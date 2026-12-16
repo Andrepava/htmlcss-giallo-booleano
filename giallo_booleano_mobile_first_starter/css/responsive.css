@@ -1,1 +1,52 @@
 /* Soluzione qui */
+
+/*tablet version*/
+
+@media screen and (min-width: 768px) {
+    #topbar {
+        display: flex;
+        /*inserita ma ridondanza*/
+        align-items: center;
+        /*idem*/
+        justify-content: left;
+        /*elemento necessario, meglio però flex-start per allineamento a sinistra*/
+    }
+
+    main {
+        padding: 50px;
+    }
+
+    .recipe-origin {
+        display: inline;
+    }
+
+    .recipe-name {
+        font-size: 1.8em;
+    }
+
+    .quick-notes ul {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .quick-notes li {
+        flex-basis: calc(100% / 3);
+    }
+
+    .social-networks button {
+        flex-grow: 1;
+
+    }
+
+    .ads {
+        display: block;
+    }
+
+    .clearfix img {
+        float: inline-start;
+        margin-right: 10px;
+        margin-top: 10px;
+    }
+
+
+}
