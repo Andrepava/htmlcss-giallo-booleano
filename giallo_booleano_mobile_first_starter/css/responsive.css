@@ -87,3 +87,19 @@
     }
 
 }
+
+/*BONUS LARGE MOBILE 576px*/
+
+@media screen and (min-width:576px) {
+    .clearfix img {
+        float: inline-start;
+        margin-right: 10px;
+        margin-top: 10px;
+    }
+
+    .social-networks button {
+        flex-grow: 1;
+
+    }
+
+}
